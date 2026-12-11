@@ -20,6 +20,7 @@ aysusoenmez/awareness_dataset,df5def79dc4abd321020cc16709f2d760a9fff59,add colum
 imageomics/Heliconius-Collection_Cambridge-Butterfly,38a17b32dbb4ccbfb770c9fca414c51ddbd3c820,add column(s),miridonoso,"added the headers 'file_url', 'genus', 'hybrid_stat' to Jiggins_Heliconius_Master.csv (lfs)"
 hagara/labelled-PubMedQA,ffca9c5e26df0827fa97c659e343fb5fb0bd6017,not-a-refactoring,miridonoso,"deleted clean answers 440 record.csv, which emptied the repo. "
 nus-yam/ex-repair,563b4c6b9ef82f52d50510d21dea6888336fe2fd,add column(s),miridonoso,"added columns labeled ""program_id"" and an ""index"" column (lfs)"
+nus-yam/ex-repair,563b4c6b9ef82f52d50510d21dea6888336fe2fd,rename column(s),RyBres,"The diff shows a renaming of one column (index), which matches the file headers of the diff"
 polinaeterna/tabular-benchmark,8020d0cc485b75b30126cc18aef40e6217fc5c70,not-a-refactoring,miridonoso,"duplicated all the files from the directory ""inria-soda/tabular-benchmark"" into ""polinaeterna/tabular-benchmark"""
 BramVanroy/xlwic_wn,64d0be4341de336b3361284915cd65972640ca97,merge,miridonoso,"from message: ""merge label and test files"". Added a column to the test files with the label instead of having the labels in a separate file. (manual download)"
 syntaxnoob/weather-prediction-prototype-aws,a2061d30db07e32f34f5d50160bb77b8f4891f78,add column(s),miridonoso,"added and relabled many columns in test_aws_10min.csv. For example, ""air_pressure_2"" was added. (lfs)"
